@@ -4,6 +4,8 @@ Metal Triangle (C++)
 Small macOS desktop app that opens a Cocoa window and uses Metal to draw a single triangle
 with red, green, and blue corners, producing smooth gradients across the face.
 
+![sample screenshot](screenshot.png)
+
 Requirements
 ------------
 - macOS Tahoe (or newer) with Xcode command-line tools installed
